@@ -7,6 +7,8 @@ Welcome to the dotfiles wiki!
 - pet
 - lsd
 - fd-find
+- rifle
+- lazygit
 - fzf
 
 ## Desktop Environment
