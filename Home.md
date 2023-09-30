@@ -7,6 +7,7 @@ Welcome to the dotfiles wiki!
 - pet
 - lsd
 - fd-find
+- ripgrep
 - rifle
 - lazygit
 - fzf
